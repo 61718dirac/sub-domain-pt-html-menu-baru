@@ -4,36 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; font-src 'self'; style-src 'sha512-5EKz1Ox7yM5csIZ3VGa7QLsv8GoQIuT2dBQGAvlOA+PkKec9RHrx6bRi1nPwnAox0Rll8bQSfDnjBCM19RFy3A=='; script-src 'self' 'sha512-pydcFdl3LCKkfioAOVVHbNEuHe38rmWVmrjX4m5B9grIlckFNxFvKUH/rIcZ8Vi1DgLHiTRUIiDafM65ct9IAA==' 'sha512-Nd4jFt7IgBKdJahIIB8Tgm5tf5NOxnh92FRv0kvXZFYV7tlyD+VGNtpU92PUdFD/3G632xUPldK1v52GTYIYow=='; connect-src https:; frame-src blob:; worker-src 'none'; upgrade-insecure-requests">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; font-src 'self'; style-src 'sha512-U6trq7Ip5uUjKgtyWJYq2M7FGijvcdYhyegNOAMAWeyw5oLEtq35GGK2yQkpCLzOWnr45/Bn4W13oPKvS0nD1w=='; script-src 'self' 'sha512-MszV2AWs7iivkuHQQMtjtK0siHB5kWHw/3Zzc+BK0YDqFsH2Ne9Kh8eZ3eZhpMDeVOVU6ZNvpDtYJN3GLNf0Kw==' 'sha512-u4wxhQPhKlRPoy4dXn/NrJRrU7PIO/wBBm+0x/98nILwCj/BsbeCNJ0TfazX1CCZZ1kmwbdrYwRtZztQhi2Lyw=='; connect-src https:; frame-src blob:; worker-src 'none'; upgrade-insecure-requests">
 <title>Dokumen Online</title>
 <style>
-:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#09111c;color:#edf2f8}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#14283a 0,#09111c 58%);padding:24px 16px 32px}.shell{width:min(1120px,100%);margin:0 auto}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 2px 20px;border-bottom:1px solid #2a3b4c}.brand{font-size:clamp(18px,3vw,24px);font-weight:750;letter-spacing:.01em}.tag{color:#aab8c8;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.panel{margin:22px 0 0;padding:18px;border:1px solid #304357;border-radius:18px;background:#111d2a;box-shadow:0 18px 55px #0005}.intro{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}.heading{margin:0;font-size:20px;font-weight:700}.status{margin:0;color:#b9c6d5;font-size:14px;line-height:1.65}.status-error{color:#ffb3ad}.status-ok{color:#9be4bd}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.action{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 16px;border:1px solid #59748d;border-radius:10px;color:#f1f5fa;text-decoration:none;font-size:14px;font-weight:650}.action-primary{background:#20bd70;border-color:#20bd70;color:#071b13}.viewer{display:block;width:100%;height:min(78vh,1050px);min-height:560px;border:1px solid #34485c;border-radius:10px;background:#fff}.foot{padding:14px 4px 0;color:#8495a8;font-size:12px;line-height:1.6}@media(max-width:640px){body{padding:12px 10px 20px}.panel{padding:12px;border-radius:13px}.viewer{height:74vh;min-height:460px}.top{padding-bottom:14px}}
-.actions[hidden],.viewer[hidden]{display:none}
+:root{color-scheme:light;font-family:Arial,Helvetica,sans-serif;background:#f3f2ef;color:#202a35}*{box-sizing:border-box}body{margin:0;padding:28px 18px 40px;line-height:1.6}.shell{width:min(920px,100%);margin:0 auto}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 18px;padding:0 2px;color:#59616b;font-size:12px}.brand{font-weight:700;color:#263343}.domain{margin:0;overflow-wrap:anywhere;text-align:right}.paper{background:#fff;border:1px solid #d8dce0;padding:38px 42px}.document-head{border-bottom:2px solid #233b52;padding-bottom:22px}.issuer{margin:0 0 18px;font-size:14px;font-weight:700;color:#334c64}.heading{margin:0;font-size:30px;line-height:1.2;font-weight:700;letter-spacing:-.02em}.status{margin:14px 0 0;font-size:13px;color:#5b6571}.status-error{color:#9d2424}.status-ok{color:#38634c}.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 30px;margin:24px 0 0;padding:0 0 24px;border-bottom:1px solid #dce0e4}.meta div{min-width:0}dt{font-size:12px;color:#66717d}dd{margin:3px 0 0;font-size:14px;overflow-wrap:anywhere}.section-heading{margin:28px 0 10px;font-size:16px}.items{list-style:none;padding:0;margin:0}.item{padding:18px 0;border-bottom:1px solid #dce0e4}.item-heading{display:flex;align-items:baseline;gap:10px}.item-number{flex-shrink:0;font-size:12px;color:#7a838d}.item-title{margin:0;min-width:0;font-size:15px;line-height:1.55;font-weight:600;overflow-wrap:anywhere}.item-code{margin:4px 0 0 28px;font-size:12px;color:#66717d;overflow-wrap:anywhere}.item-values{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin:12px 0 0 28px}.item-values div{min-width:0}.item-values dd{font-size:14px;font-variant-numeric:tabular-nums}.totals{width:min(390px,100%);margin:24px 0 0 auto}.totals div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:6px 0}.totals dt{font-size:13px}.totals dd{margin:0;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}.totals .grand-total{margin-top:8px;padding:14px 0;border-top:2px solid #233b52}.grand-total dt,.grand-total dd{font-size:18px;font-weight:700;color:#202a35}.privacy,.foot,.pdf-note{font-size:12px;line-height:1.65;color:#66717d}.privacy{margin:22px 0 0}.pdf-section{border-top:1px solid #dce0e4;padding-top:20px;margin-top:26px}.pdf-section h2{margin:0 0 4px;font-size:15px}.pdf-note{margin:0 0 12px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.action{display:inline-block;min-height:42px;padding:10px 16px;border:1px solid #334c64;background:#fff;color:#233b52;text-decoration:none;font:600 13px/1.6 Arial,Helvetica,sans-serif;cursor:pointer;text-align:center}.action-primary{background:#233b52;color:#fff}.action:focus-visible{outline:3px solid #92a8ba;outline-offset:3px}.action:disabled{opacity:.65;cursor:wait}.pdf-status{margin:8px 0 0;font-size:12px;color:#5b6571}.foot{margin:18px 2px 0}.empty{font-size:14px;color:#66717d}[hidden]{display:none!important}@media(max-width:640px){body{padding:16px 10px 28px}.paper{padding:24px 20px}.heading{font-size:26px}.top{font-size:11px}.meta{gap:16px;grid-template-columns:minmax(0,1fr)}.item-values{grid-template-columns:minmax(0,1fr);gap:6px}.item-values div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.item-values dd{margin:0;text-align:right}.item-code,.item-values{margin-left:0}.totals{width:100%}}@media print{body{padding:0;background:#fff}.paper{border:0;padding:0}.top,.pdf-section,.foot{display:none}.item{break-inside:avoid}.heading{font-size:26px}}
 </style>
 <script>
-(function(){'use strict';var host=String(location.hostname||'').toLowerCase().replace(/\.$/,''),labels=host.split('.'),known={auth:1,panel:1,order:1,shop:1,security:1,project:1,api:1,www:1,cs:1,dev:1,pt:1,cv:1,secure:1,parfum:1},local=host==='localhost'||host==='::1'||/^127(?:\.\d{1,3}){3}$/.test(host),base='';if(labels.length>2&&Object.prototype.hasOwnProperty.call(known,labels[0]))labels.shift();base=labels.join('.')||host;var apiOrigin='';if(local&&['http:','https:'].includes(location.protocol))apiOrigin=location.origin;else if(location.protocol==='https:'&&/^(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/.test(base))apiOrigin='https://api.'+base;window.__DIRAC_DOCUMENT_VIEW_API__=apiOrigin;var policy=document.createElement('meta');policy.httpEquiv='Content-Security-Policy';policy.content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; font-src 'self'; style-src 'sha512-5EKz1Ox7yM5csIZ3VGa7QLsv8GoQIuT2dBQGAvlOA+PkKec9RHrx6bRi1nPwnAox0Rll8bQSfDnjBCM19RFy3A=='; script-src 'self' 'sha512-Nd4jFt7IgBKdJahIIB8Tgm5tf5NOxnh92FRv0kvXZFYV7tlyD+VGNtpU92PUdFD/3G632xUPldK1v52GTYIYow=='; connect-src "+(apiOrigin||"'none'")+"; frame-src blob:; worker-src 'none'; upgrade-insecure-requests";(document.head||document.documentElement).appendChild(policy);})();
+(function(){'use strict';var host=String(location.hostname||'').toLowerCase().replace(/\.$/,''),labels=host.split('.'),known={auth:1,panel:1,order:1,shop:1,security:1,project:1,api:1,www:1,cs:1,dev:1,pt:1,cv:1,secure:1,parfum:1},local=host==='localhost'||host==='::1'||/^127(?:\.\d{1,3}){3}$/.test(host),base='';if(labels.length>2&&Object.prototype.hasOwnProperty.call(known,labels[0]))labels.shift();base=labels.join('.')||host;var apiOrigin='';if(local&&['http:','https:'].includes(location.protocol))apiOrigin=location.origin;else if(location.protocol==='https:'&&/^(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/.test(base))apiOrigin='https://api.'+base;window.__DIRAC_DOCUMENT_VIEW_API__=apiOrigin;var policy=document.createElement('meta');policy.httpEquiv='Content-Security-Policy';policy.content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; font-src 'self'; style-src 'sha512-U6trq7Ip5uUjKgtyWJYq2M7FGijvcdYhyegNOAMAWeyw5oLEtq35GGK2yQkpCLzOWnr45/Bn4W13oPKvS0nD1w=='; script-src 'self' 'sha512-u4wxhQPhKlRPoy4dXn/NrJRrU7PIO/wBBm+0x/98nILwCj/BsbeCNJ0TfazX1CCZZ1kmwbdrYwRtZztQhi2Lyw=='; connect-src "+(apiOrigin||"'none'")+"; frame-src blob:; worker-src 'none'; upgrade-insecure-requests";(document.head||document.documentElement).appendChild(policy);})();
 </script>
 </head>
 <body>
 <div class="shell">
-<header class="top"><div class="brand">Dokumen Online</div><div class="tag">Akses dokumen pribadi</div></header>
-<main class="panel">
-<div class="intro"><h1 class="heading">Pratinjau dokumen</h1><p id="documentStatus" class="status" role="status" aria-live="polite">Memeriksa tautan dokumen…</p></div>
-<div id="documentActions" class="actions" hidden><a id="openDocument" class="action action-primary" target="_blank" rel="noopener noreferrer">Buka PDF</a><a id="downloadDocument" class="action" download="dokumen.pdf">Unduh PDF</a></div>
-<iframe id="documentFrame" class="viewer" title="Pratinjau dokumen PDF" hidden></iframe>
-<p class="foot">Tautan ini bersifat pribadi dan hanya dapat digunakan selama masa berlakunya. Simpan salinan PDF jika dokumen diperlukan kembali.</p>
+<header class="top"><span class="brand">Dokumen online</span><p id="domainName" class="domain"></p></header>
+<main class="paper" id="documentPaper" aria-busy="true">
+<header class="document-head"><p id="documentIssuer" class="issuer">Dokumen perusahaan</p><h1 id="documentTitle" class="heading">Rincian dokumen</h1><p id="documentStatus" class="status" role="status" aria-live="polite">Memeriksa tautan dokumen…</p></header>
+<section id="documentDetails" aria-label="Rincian dokumen" hidden>
+<dl class="meta"><div><dt>Nomor dokumen</dt><dd id="documentReference"></dd></div><div><dt>Tanggal</dt><dd id="documentDate"></dd></div><div><dt>Penerima</dt><dd id="documentRecipient"></dd></div><div id="documentDueRow" hidden><dt>Berlaku / jatuh tempo</dt><dd id="documentDue"></dd></div></dl>
+<h2 id="itemsHeading" class="section-heading">Rincian produk / jasa</h2>
+<ol id="documentItems" class="items"></ol>
+<p id="documentEmpty" class="empty" hidden>Isi lengkap dokumen tersedia pada PDF.</p>
+<dl id="documentTotals" class="totals" aria-label="Ringkasan nilai"></dl>
+<p class="privacy">Nama penerima disamarkan. Alamat, email, nomor telepon, dan data pribadi lainnya tidak ditampilkan pada rincian ini.</p>
+<section class="pdf-section" aria-labelledby="pdfHeading"><h2 id="pdfHeading">PDF asli</h2><p class="pdf-note">PDF lengkap berisi data penerima. Gunakan hanya untuk keperluan dokumen ini.</p><button id="prepareDocument" class="action" type="button">Siapkan PDF</button><div id="documentActions" class="actions" hidden><a id="openDocument" class="action action-primary" target="_blank" rel="noopener noreferrer">Buka PDF lengkap</a><a id="downloadDocument" class="action" download="dokumen.pdf">Unduh PDF</a></div><p id="pdfStatus" class="pdf-status" role="status" aria-live="polite"></p></section>
+</section>
+<noscript><p>Aktifkan JavaScript untuk membuka rincian dokumen dari tautan pribadi ini.</p></noscript>
 </main>
+<p id="documentExpiry" class="foot">Tautan ini bersifat pribadi. Jangan teruskan kepada pihak lain.</p>
 </div>
 <script>
 'use strict';
 (function(){
   const status = document.getElementById('documentStatus');
-  const frame = document.getElementById('documentFrame');
+  const paper = document.getElementById('documentPaper');
+  const details = document.getElementById('documentDetails');
   const actions = document.getElementById('documentActions');
+  const prepareButton = document.getElementById('prepareDocument');
+  const pdfStatus = document.getElementById('pdfStatus');
   const openLink = document.getElementById('openDocument');
   const downloadLink = document.getElementById('downloadDocument');
   const apiOrigin = String(window.__DIRAC_DOCUMENT_VIEW_API__ || '');
-  let objectUrl = '';
+  let objectUrl = '', pdfPending = false;
+  document.getElementById('domainName').textContent = location.hostname;
   function showError(message) {
     status.className = 'status status-error';
     status.textContent = message;
@@ -44,50 +56,141 @@
     if (tokens.length !== 1 || params.toString() !== 'share=' + tokens[0] || !/^dsv1\.[A-Za-z0-9_-]{16}\.[A-Za-z0-9_-]{1,174800}\.[A-Za-z0-9_-]{22}$/.test(tokens[0])) return '';
     return tokens[0];
   }
+  const token = tokenFromFragment();
+  function dateText(value) {
+    return new Date(value + 'T12:00:00Z').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  }
+  function money(value, currency) {
+    return new Intl.NumberFormat('id-ID', { style: 'currency', currency, minimumFractionDigits: value % 100 ? 2 : 0, maximumFractionDigits: 2 }).format(value / 100);
+  }
+  function element(tag, className, value) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (value !== undefined) node.textContent = String(value);
+    return node;
+  }
+  function entry(label, value, className) {
+    const row = element('div', className);
+    row.appendChild(element('dt', '', label));
+    row.appendChild(element('dd', '', value));
+    return row;
+  }
+  function validateDocument(data) {
+    const doc = data && data.document;
+    const text = (value, max) => typeof value === 'string' && value.length <= max;
+    const amount = value => Number.isSafeInteger(value) && value >= 0 && value <= 99999999999999;
+    const date = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value + 'T12:00:00Z'));
+    if (!data || data.ok !== true || !doc || !['invoice','proforma','quotation','delivery','receipt','statement','cancellation','handover','purchase','authorization','tax_letter','tax_summary','letter'].includes(doc.kind)
+        || !text(doc.title, 100) || !text(doc.issuerName, 80) || !text(doc.reference, 253) || !date(doc.date) || !text(doc.due, 10) || doc.due && !date(doc.due)
+        || !['IDR','USD','SGD','EUR'].includes(doc.currency) || doc.recipient !== 'Nama disamarkan' || !Array.isArray(doc.items) || doc.items.length > 100
+        || ![doc.subtotal,doc.discount,doc.shipping,doc.tax,doc.total].every(amount)
+        || !text(data.expires_at, 40) || !Number.isFinite(Date.parse(data.expires_at))
+        || doc.items.some(item => !item || !text(item.description, 300) || !text(item.productCode, 80) || !text(item.unit, 24)
+          || !Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > 9999 || !amount(item.price) || !amount(item.total))) {
+      throw new Error('Rincian dokumen tidak valid.');
+    }
+    return doc;
+  }
+  function renderDocument(data) {
+    const doc = validateDocument(data);
+    const priced = ['invoice','proforma','quotation','purchase'].includes(doc.kind);
+    const itemPrices = priced || ['delivery','handover'].includes(doc.kind);
+    document.getElementById('documentIssuer').textContent = doc.issuerName;
+    document.getElementById('documentTitle').textContent = doc.title;
+    document.title = doc.title + ' — ' + doc.issuerName;
+    document.getElementById('documentReference').textContent = doc.reference;
+    document.getElementById('documentDate').textContent = dateText(doc.date);
+    document.getElementById('documentRecipient').textContent = doc.recipient;
+    if (doc.due) {
+      document.getElementById('documentDue').textContent = dateText(doc.due);
+      document.getElementById('documentDueRow').hidden = false;
+    }
+    const items = document.getElementById('documentItems');
+    const fragment = document.createDocumentFragment();
+    doc.items.forEach((item, index) => {
+      const row = element('li', 'item'), heading = element('div', 'item-heading');
+      heading.appendChild(element('span', 'item-number', String(index + 1).padStart(2, '0') + '.'));
+      heading.appendChild(element('h3', 'item-title', item.description));
+      row.appendChild(heading);
+      if (item.productCode) row.appendChild(element('p', 'item-code', 'Kode: ' + item.productCode));
+      const values = element('dl', 'item-values');
+      values.appendChild(entry('Jumlah', item.quantity + ' ' + item.unit));
+      if (itemPrices) {
+        values.appendChild(entry('Harga satuan', money(item.price, doc.currency)));
+        values.appendChild(entry('Jumlah harga', money(item.total, doc.currency)));
+      }
+      row.appendChild(values);
+      fragment.appendChild(row);
+    });
+    items.appendChild(fragment);
+    document.getElementById('itemsHeading').hidden = !doc.items.length;
+    document.getElementById('documentEmpty').hidden = !!doc.items.length;
+    const totals = document.getElementById('documentTotals');
+    if (priced) {
+      totals.appendChild(entry('Subtotal', money(doc.subtotal, doc.currency)));
+      totals.appendChild(entry('Diskon', money(doc.discount, doc.currency)));
+      totals.appendChild(entry('Ongkos kirim', money(doc.shipping, doc.currency)));
+      totals.appendChild(entry('PPN', money(doc.tax, doc.currency)));
+      totals.appendChild(entry('Total', money(doc.total, doc.currency), 'grand-total'));
+    } else if (doc.kind === 'receipt') {
+      totals.appendChild(entry('Jumlah diterima', money(doc.total, doc.currency), 'grand-total'));
+    }
+    document.getElementById('documentExpiry').textContent = 'Tautan pribadi berlaku sampai ' + new Date(data.expires_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' }) + '. Jangan teruskan kepada pihak lain.';
+    details.hidden = false;
+  }
+  async function requestDocument(accept) {
+    const response = await fetch(apiOrigin + '/api/admin?action=admin_document_share_public', {
+      method: 'POST', mode: 'cors', credentials: 'omit', cache: 'no-store', redirect: 'error', referrerPolicy: 'no-referrer',
+      headers: { 'Content-Type': 'application/json', 'Accept': accept }, body: JSON.stringify({ token })
+    });
+    if (!response || response.status !== 200 || String(response.headers.get('Content-Type') || '').toLowerCase().split(';')[0].trim() !== accept) {
+      if (response && response.status === 429) throw new Error('Terlalu banyak permintaan. Coba kembali beberapa saat lagi.');
+      if (response && response.status === 503) throw new Error('Dokumen sementara tidak dapat dimuat. Coba kembali beberapa saat lagi.');
+      throw new Error('Tautan tidak valid, telah kedaluwarsa, atau dokumen tidak tersedia.');
+    }
+    return response;
+  }
   async function loadDocument() {
-    const token = tokenFromFragment();
     if (!token || !apiOrigin) {
       showError('Tautan dokumen tidak valid atau tidak dapat digunakan pada alamat ini.');
+      paper.setAttribute('aria-busy', 'false');
       return;
     }
-    status.className = 'status';
     status.textContent = 'Memuat dan memeriksa dokumen…';
     try {
-      const response = await fetch(apiOrigin + '/api/admin?action=admin_document_share_public', {
-        method: 'POST',
-        mode: 'cors',
-        credentials: 'omit',
-        cache: 'no-store',
-        redirect: 'error',
-        referrerPolicy: 'no-referrer',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/pdf' },
-        body: JSON.stringify({ token })
-      });
-      if (!response || response.status !== 200 || !String(response.headers.get('Content-Type') || '').toLowerCase().startsWith('application/pdf')) {
-        if (response && response.status === 429) throw new Error('Terlalu banyak permintaan. Coba kembali beberapa saat lagi.');
-        if (response && response.status === 503) throw new Error('Dokumen sementara tidak dapat dimuat. Coba kembali beberapa saat lagi.');
-        throw new Error('Tautan tidak valid, telah kedaluwarsa, atau dokumen tidak tersedia.');
-      }
-      const buffer = await response.arrayBuffer();
-      const bytes = new Uint8Array(buffer);
+      const response = await requestDocument('application/json');
+      let data;
+      try { data = await response.json(); } catch (_) { throw new Error('Rincian dokumen tidak valid.'); }
+      renderDocument(data);
+      status.className = 'status status-ok';
+      status.textContent = 'Rincian sesuai dokumen terverifikasi.';
+    } catch (error) {
+      showError(error && error.message ? error.message : 'Dokumen tidak dapat dimuat.');
+    } finally { paper.setAttribute('aria-busy', 'false'); }
+  }
+  async function prepareDocument() {
+    if (pdfPending || objectUrl || details.hidden || !token || !apiOrigin) return;
+    pdfPending = true;
+    prepareButton.disabled = true;
+    pdfStatus.textContent = 'Menyiapkan PDF…';
+    try {
+      const response = await requestDocument('application/pdf');
+      const buffer = await response.arrayBuffer(), bytes = new Uint8Array(buffer);
       if (bytes.length < 10 || bytes.length > 2097152 || bytes[0] !== 0x25 || bytes[1] !== 0x50
-          || bytes[2] !== 0x44 || bytes[3] !== 0x46 || bytes[4] !== 0x2d) {
-        throw new Error('Berkas yang diterima bukan PDF yang valid.');
-      }
-      const blob = new Blob([buffer], { type: 'application/pdf' });
-      objectUrl = URL.createObjectURL(blob);
-      frame.src = objectUrl;
-      frame.hidden = false;
+          || bytes[2] !== 0x44 || bytes[3] !== 0x46 || bytes[4] !== 0x2d) throw new Error('Berkas yang diterima bukan PDF yang valid.');
+      objectUrl = URL.createObjectURL(new Blob([buffer], { type: 'application/pdf' }));
       openLink.href = objectUrl;
       downloadLink.href = objectUrl;
       actions.hidden = false;
-      status.className = 'status status-ok';
-      status.textContent = 'Dokumen berhasil dimuat. Integritas PDF telah diperiksa oleh server.';
+      prepareButton.hidden = true;
+      pdfStatus.textContent = 'PDF siap dibuka atau diunduh.';
     } catch (error) {
-      showError(error && error.message ? error.message : 'Dokumen tidak dapat dimuat.');
-    }
+      pdfStatus.textContent = error && error.message ? error.message : 'PDF tidak dapat dimuat.';
+      prepareButton.disabled = false;
+    } finally { pdfPending = false; }
   }
-  window.addEventListener('pagehide', function(){ if (objectUrl) URL.revokeObjectURL(objectUrl); });
+  prepareButton.addEventListener('click', prepareDocument);
+  window.addEventListener('pagehide', function(event){ if (objectUrl && !event.persisted) URL.revokeObjectURL(objectUrl); });
   loadDocument();
 })();
 </script>
